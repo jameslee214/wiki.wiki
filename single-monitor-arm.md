@@ -1,6 +1,7 @@
 ## Single Monitor Arm
 - [Coupang online store](https://www.coupang.com/vp/products/6549134227?vendorItemId=81854972709&sourceType=MyCoupang_my_orders_list_product_title&isAddedCart=)
 - ₩28,900
+- `40cm`
 
 <img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/178760067-f7dd1c4e-3f23-4035-ac49-e3f5d7eb172b.png">
 
