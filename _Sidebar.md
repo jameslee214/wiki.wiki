@@ -7,5 +7,5 @@
       - [ALEX](alex)
       - [Single Monitor Arm](single-monitor-arm)
   - Cable
-    - [ARTMU](artmu-dp-to-c)
-    - [Belkin Hub F4U092btSGY](belkin-c-hub)
+    - [ARTMU C-to-DP](artmu-dp-to-c)
+    - [BELKIN Hub F4U092btSGY](belkin-c-hub)
