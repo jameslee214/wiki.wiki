@@ -1,7 +1,7 @@
 ## VINLIDEN
 - [IKEA online store](https://www.ikea.com/kr/ko/p/vinliden-2-seat-sofa-hakebo-beige-s29304609/)
 - ₩449,000
-- `163cmx97` `103`
+- `163x97cm` `108cm`
 
 <img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/178749671-96b6ef45-ed78-4a3a-84fd-ec9deb45227d.png">
 
