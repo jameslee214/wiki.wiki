@@ -7,5 +7,5 @@
 - [Single Monitor Arm](single-monitor-arm) **28,900** `x2`
 
 ## Cable
-- [ARTMU C-to-DP](artmu-dp-to-c)
+- [ARTMU C-to-DP, PD](artmu-dp-to-c)
 - [BELKIN Hub F4U092btSGY](belkin-c-hub)
