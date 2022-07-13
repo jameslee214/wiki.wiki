@@ -5,3 +5,4 @@
       - [HANSOLA](hansola)
       - [LAGKAPTEN](lagkapten)
       - [LINNMON/ADILS](linnmon-adils)
+      - [ALEX](alex)
