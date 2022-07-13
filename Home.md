@@ -7,5 +7,5 @@
 - [Single Monitor Arm](single-monitor-arm) **28,900** `x2`
 
 ## Cable
-- [ARTMU dp to c](artmu-dp-to-c)
-- [Belkin c hub](belkin-c-hub)
+- [ARTMU Dp to C](artmu-dp-to-c)
+- [Belkin Hub](belkin-c-hub)
