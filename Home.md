@@ -7,4 +7,4 @@
 - [Single Monitor Arm](single-monitor-arm) **28,900** `x2`
 
 ## Cable
-- [ARTMU](artmu-dp-to-c)
+- [ARTMU DP to USB-C](artmu-dp-to-c)
