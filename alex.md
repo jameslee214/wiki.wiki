@@ -1,7 +1,7 @@
 ## ALEX
 - [IKEA online store](https://www.ikea.com/kr/ko/p/alex-drawer-unit-white-40473549/)
 - ₩99,900
-- `58x36cm` `cm`
+- `58x36cm` `70cm`
 
 <img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/178757340-190bf4de-7d64-4c46-9454-af2adc1c5a3d.png">
 
