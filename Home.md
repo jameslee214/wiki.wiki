@@ -11,5 +11,5 @@
 - [BELKIN Hub F4U092btSGY](belkin-c-hub)
 
 ## Display
-- [SAMSUNG UN55KS8000FXKR](samsung-un55ks8000fxkr) `55inch`
-- [LG 27GP950](lg-27gp950) `27inch`
+- [SAMSUNG UN55KS8000FXKR](samsung-un55ks8000fxkr) `55` `4K`
+- [LG 27GP950](lg-27gp950) `27` `4K`
