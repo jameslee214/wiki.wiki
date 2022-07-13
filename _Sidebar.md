@@ -1,6 +1,5 @@
 - [Home](home)
-  - [House](house)
-    - [Furniture](house-furniture)
+    - Furniture
       - [VINLIDEN](vinliden)
       - [HANSOLA](hansola)
       - [LAGKAPTEN](lagkapten)
