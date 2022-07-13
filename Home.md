@@ -13,7 +13,7 @@
 ## Display
 - [SAMSUNG UN55KS8000FXKR](samsung-un55ks8000fxkr) `55` `4K`
 - [LG 27GP950](lg-27gp950) `27` `4K`
-- [DELL U2419HC](dell-u2419hc) `FHD` `USB-C` `PD`
+- [DELL U2419HC](dell-u2419hc) `24` `FHD` `USB-C` `PD`
 
 ## Keyboard & Mouse
 - REALFORCE 87u `gen1`
