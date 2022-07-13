@@ -1,8 +1,8 @@
 ## ARTMU dp to c
 - [Naver online store](https://www.ikea.com/kr/ko/p/vinliden-2-seat-sofa-hakebo-beige-s29304609/)
 - ₩22,900
-- `163x97cm` `108cm`
+- `8K@60hz` `4K@120hz` `PD 100W` `HDR`
 
-<img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/178765369-9426b771-8406-4ebc-bb6e-8f5193b2b35e.png">
+<img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/178766980-1fbd5399-ff39-47bb-86e2-7fac6d06fcbf.png">
 
-<img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/178765605-5ffd1ad2-0dec-4b19-9789-15a104e2d8f3.png">
+<img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/178767322-fe57a71f-0422-4109-89a4-fd2639b6cae7.png">
