@@ -1,0 +1,1 @@
+- VINLIDEN https://www.ikea.com/kr/ko/p/vinliden-2-seat-sofa-hakebo-beige-s29304609/
