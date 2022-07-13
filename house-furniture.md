@@ -1,3 +1,4 @@
+## Furniture
 - [VINLIDEN](vinliden) **499,000**
 - [HANSOLA](hansola) **79,900** `x2`
 - [LINNMON/ADILS](linnmon-adils) **39,000** `100x60cm`
