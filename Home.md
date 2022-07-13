@@ -8,35 +8,36 @@
 
 ## Cable
 - [ARTMU C-to-DP/PD](artmu-dp-to-c)
-- [BELKIN Hub F4U092btSGY](belkin-c-hub)
+- [Belkin Hub F4U092btSGY](belkin-c-hub)
+- Mcdodo USB-C
 
 ## Display
-- [SAMSUNG UN55KS8000FXKR](samsung-un55ks8000fxkr) `55` `4K`
+- [Samsung UN55KS8000FXKR](samsung-un55ks8000fxkr) `55` `4K`
 - [LG 27GP950](lg-27gp950) `27` `4K`
 - [DELL U2419HC](dell-u2419hc) `24` `FHD` `USB-C` `PD`
 
 ## Keyboard & Mouse
-- REALFORCE 87u `gen1`
-- DURGOD TAUCHE.T BW `beige`
-- DURGOD Fusion `red`
-- HANSUNG GK893B `white`
-- LOGITECH MX ANYWARE `USB-C`
-- LOGITECH MX VERTICAL `USB-C`
-- LOGITECH MX LIFT VERTICAL `battrey`
-- LOGITECH MX Master 2 `USB-A`
+- Realforce 87u `gen1`
+- Durgod TAUCHE.T BW `beige`
+- Durgod Fusion `red`
+- Hansung GK893B `white`
+- Logitech MX Anyware`USB-C`
+- Logitech MX Vertical `USB-C`
+- Logitech MX Lift Vertical `battrey`
+- Logitech MX Master 2 `USB-A`
 
 ## Laptop & Tablet
-- LENOVO THINKPAD X1 `gen7`
-- APPLE MACBOOK PRO `15` `2016`
-- APPLE MACBOOK `16` `M1` `PRO` `1TB` `32GB`
-- APPLE IPAD `10.9` `pro` `pencel`
+- Lenovo Thinkpad X1 `gen7`
+- Apple Macbook Pro `15` `2016`
+- Apple Macbook `16` `M1` `PRO` `1TB` `32GB`
+- Apple iPad`10.9` `pro` `pencel`
 
 ## Desktop
-- INTEL ALDERLAKE `cpu` `12900K` `12th`
-- AMD RADEON `gpu` `6900x` `usb-c`
-- SAMSUNG D-RAM `ddr4` `32G` `x2` `desktop`
-- SAMSUNG 980 PRO `ssd` `512gb` `m.2`
+- Intel Alder Lake `cpu` `12900K` `12th`
+- AMD Radeon `gpu` `6900x` `usb-c`
+- Samsung D-RAM `ddr4` `32G` `x2` `desktop`
+- Samsung 980 PRO `ssd` `512gb` `m.2`
 
 ## Phone
-- APPLE iPhone `x` `maui`
-- SAMSUNG GALAXY `A53` `maui`
+- Apple iPhone `x` `maui`
+- Samsung Galaxy `A53` `maui`
