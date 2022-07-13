@@ -1,4 +1,4 @@
-## LAGKAPTEN
+# LAGKAPTEN
 - [IKEA online store](https://www.ikea.com/kr/ko/p/lagkapten-table-top-white-stained-oak-effect-90460667/)
 - ₩39,000
 - 120x60 3.4cm
