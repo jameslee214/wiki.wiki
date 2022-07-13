@@ -29,7 +29,12 @@
 - LENOVO THINKPAD X1 `gen7`
 - APPLE MACBOOK PRO `15` `2016`
 - APPLE MACBOOK `16` `M1` `PRO` `1TB` `32GB`
-- APPLE iPad `10.9` `pro` `pencel`
+- APPLE IPAD `10.9` `pro` `pencel`
+
 ## PC
 - INTEL ALDERLAKE `cpu` `12900K` `12th`
 - AMD RADEON `gpu` `6900x` `usb-c`
+
+# PHONE
+- APPLE IPHONE `x` `development`
+- GOOGLE PIXEL `gen6` `development`
