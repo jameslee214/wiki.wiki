@@ -1,3 +1,3 @@
 - [Home](home)
   - [House](house)
-    - [Furniture](furniture)
+    - [Furniture](house-furniture)
