@@ -1,5 +1,5 @@
 ## VINLIDEN
-- [IKEA Online](https://www.ikea.com/kr/ko/p/vinliden-2-seat-sofa-hakebo-beige-s29304609/)
+- [IKEA online store](https://www.ikea.com/kr/ko/p/vinliden-2-seat-sofa-hakebo-beige-s29304609/)
 - 449,000
 - 163x97, 108
 
