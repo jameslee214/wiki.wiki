@@ -41,6 +41,9 @@
 - Samsung D-RAM `ddr4` `32G` `x2` `desktop`
 - Samsung 980 PRO `ssd` `512gb` `m.2`
 
+## Game
+- Microsoft Xbox Series X
+
 ## Phone
 - Apple iPhone `x` `maui`
 - Samsung Galaxy `A53` `maui`
