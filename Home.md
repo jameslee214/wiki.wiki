@@ -37,4 +37,4 @@
 
 # PHONE
 - APPLE IPHONE `x` `development`
-- GOOGLE PIXEL `gen6` `development`
+- SAMSUNG GALAXY `A53` `development`
