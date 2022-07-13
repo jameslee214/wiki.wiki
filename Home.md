@@ -25,7 +25,10 @@
 - LOGITECH MX LIFT VERTICAL `battrey`
 - LOGITECH MX Master 2 `USB-A`
 
-## Laptop
+## Laptop & Tablet
 - LENOVO THINKPAD X1 `gen7`
 - APPLE MACBOOK PRO `15` `2016`
 - APPLE MACBOOK `16` `M1` `PRO` `1TB` `32GB`
+- APPLE iPad `10.9` `pro` `pencel`
+## PC
+- INTEL ALDERLAKE `12900K` `12th`
