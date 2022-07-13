@@ -2,3 +2,4 @@
   - [House](house)
     - [Furniture](house-furniture)
       - [VINLIDEN](vinliden)
+      - [HANSOLA](hansola)
