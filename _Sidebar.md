@@ -4,3 +4,4 @@
       - [VINLIDEN](vinliden)
       - [HANSOLA](hansola)
       - [LAGKAPTEN](lagkapten)
+      - [LINNMON/ADILS](linnmon-adils)
