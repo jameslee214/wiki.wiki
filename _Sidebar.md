@@ -5,4 +5,5 @@
       - [HANSOLA](hansola)
       - [LAGKAPTEN](lagkapten)
       - [LINNMON/ADILS](linnmon-adils)
+      - [ALEX](alex)
       - [Single Monitor Arm](single-monitor-arm)
