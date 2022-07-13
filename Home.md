@@ -8,4 +8,4 @@
 
 ## Cable
 - [ARTMU Dp to C](artmu-dp-to-c)
-- [Belkin F4U092btSGY](belkin-c-hub)
+- [Belkin Hub F4U092btSGY](belkin-c-hub)
