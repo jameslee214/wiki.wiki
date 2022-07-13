@@ -3,6 +3,9 @@
 - ₩109,000
 - `C-Type` `6Port` `PD` `PD 100W`
 
-<img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/178766980-1fbd5399-ff39-47bb-86e2-7fac6d06fcbf.png">
+<img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/178769227-129a30b1-4f38-46fd-bffa-0824aca5ae07.png">
 
-<img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/178767322-fe57a71f-0422-4109-89a4-fd2639b6cae7.png">
+<img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/178769645-b78a81f3-2823-4fa2-85e0-65258d8b4022.png">
+
+<img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/178769895-b83c4286-3ade-444e-aeeb-4147f505c860.png">
+
