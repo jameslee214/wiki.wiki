@@ -31,4 +31,5 @@
 - APPLE MACBOOK `16` `M1` `PRO` `1TB` `32GB`
 - APPLE iPad `10.9` `pro` `pencel`
 ## PC
-- INTEL ALDERLAKE `12900K` `12th`
+- INTEL ALDERLAKE `cpu` `12900K` `12th`
+- AMD RADEON `gpu` `6900x` `usb-c`
