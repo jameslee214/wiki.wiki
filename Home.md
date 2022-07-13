@@ -16,6 +16,7 @@
 - [Samsung UN55KS8000FXKR](samsung-un55ks8000fxkr) `55` `4K`
 - [LG 27GP950](lg-27gp950) `27` `4K`
 - [DELL U2419HC](dell-u2419hc) `24` `FHD` `USB-C` `PD`
+- DELL U4320Q `43` `4K` `USB-C` `PD`
 
 ## Keyboard & Mouse
 - Realforce 87u `gen1`
