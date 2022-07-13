@@ -1,1 +1,2 @@
 - [VINLIDEN](https://www.ikea.com/kr/ko/p/vinliden-2-seat-sofa-hakebo-beige-s29304609/) 499,000
+- [HANSOLA](https://www.ikea.com/kr/ko/p/hansola-chair-bamboo-brown-hillared-anthracite-00476470/) 79,900
