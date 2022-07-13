@@ -31,10 +31,12 @@
 - APPLE MACBOOK `16` `M1` `PRO` `1TB` `32GB`
 - APPLE IPAD `10.9` `pro` `pencel`
 
-## PC
+## Desktop
 - INTEL ALDERLAKE `cpu` `12900K` `12th`
 - AMD RADEON `gpu` `6900x` `usb-c`
+- SAMSUNG D-RAM `ddr4` `32G` `x2` `desktop`
+- SAMSUNG 980 PRO `ssd` `512gb` `m.2`
 
-# PHONE
-- APPLE IPHONE `x` `maui`
+## Phone
+- APPLE iPhone `x` `maui`
 - SAMSUNG GALAXY `A53` `maui`
