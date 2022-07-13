@@ -36,5 +36,5 @@
 - AMD RADEON `gpu` `6900x` `usb-c`
 
 # PHONE
-- APPLE IPHONE `x` `development`
-- SAMSUNG GALAXY `A53` `development`
+- APPLE IPHONE `x` `maui`
+- SAMSUNG GALAXY `A53` `maui`
