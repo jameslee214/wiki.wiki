@@ -5,4 +5,6 @@
 
 <img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/178760222-9022def6-21d6-46cb-ae48-3e8f645d2a89.png">
 
-<img width="588" alt="image" src="https://user-images.githubusercontent.com/52397976/178760313-a83ed286-c9ec-47f5-8df7-abe89db95f5c.png">
+<img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/178760415-55fe1c13-3d82-41e2-a923-6e4b6ca0ff0f.png">
+
+<img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/178760313-a83ed286-c9ec-47f5-8df7-abe89db95f5c.png">
