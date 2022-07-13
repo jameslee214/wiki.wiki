@@ -6,10 +6,11 @@
 - [ALEX](alex) **99,900**
 - [Single Monitor Arm](single-monitor-arm) **28,900** `x2`
 
-## Cable
+## Cable & Adapter
 - [ARTMU C-to-DP/PD](artmu-dp-to-c)
 - [Belkin Hub F4U092btSGY](belkin-c-hub)
 - Mcdodo USB-C
+- VALUE-M Adapter
 
 ## Display
 - [Samsung UN55KS8000FXKR](samsung-un55ks8000fxkr) `55` `4K`
