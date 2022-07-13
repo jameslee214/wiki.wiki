@@ -1,5 +1,6 @@
 - [IKEA online store]()
 - 39,000
+- 100x60
 
 <img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/178755753-8a365103-a9d2-4725-bc96-85f724563599.png">
 
