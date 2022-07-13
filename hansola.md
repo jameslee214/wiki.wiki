@@ -1,6 +1,6 @@
 ## HANSOLA
 - [IKEA online store](https://www.ikea.com/kr/ko/p/hansola-chair-bamboo-brown-hillared-anthracite-00476470/)
-- ₩79,900 x2
+- ₩79,900 `x2`
 - `45x42cm` `76cm`
 
 <img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/178752818-7e806d53-60e6-422a-9dfa-526a46b7f46d.png">
