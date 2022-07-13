@@ -15,6 +15,7 @@
 - [LG 27GP950](lg-27gp950) `27` `4K`
 
 ## Keyboard
-- REALFORCE 87u Gen1
-- DURGOD TAUCHE.T BW Beige
-- HANSUNG GK893B WHITE
+- REALFORCE 87u `gen1`
+- DURGOD TAUCHE.T BW `beige`
+- DURGOD Fusion `red`
+- HANSUNG GK893B `white`
