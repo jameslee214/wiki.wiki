@@ -1,5 +1,5 @@
 ## SAMSUNG UN55KS8000FXKR
-- [Coupang online store](https://www.coupang.com/vp/products/6549134227?vendorItemId=81854972709&sourceType=MyCoupang_my_orders_list_product_title&isAddedCart=)
+- [Danawa online store](https://prod.danawa.com/info/?pcode=4000223)
 - ₩2,200,000
 - `55` `4K` `Quantum dot`
 
