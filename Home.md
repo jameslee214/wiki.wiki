@@ -17,7 +17,7 @@
 - [LG 27GP950](lg-27gp950) `27` `4K`
 - [DELL U2419HC](dell-u2419hc) `24` `FHD` `USB-C` `PD`
 - DELL U4320Q `43` `4K` `USB-C` `PD`
-- PORTABLE Monitor `14` `4K` `usb-c`
+- [GOLAB GL156UT](golab-gl156ut) `portable` `14` `4K` `usb-c` `hdr`
 
 ## Keyboard & Mouse
 - Realforce 87u `gen1`
