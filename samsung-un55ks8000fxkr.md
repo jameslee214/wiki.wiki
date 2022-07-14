@@ -3,7 +3,7 @@
 - ₩2,200,000
 - `55` `4K` `Quantum dot`
 
-## 이미지
+## Images
 
 <img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/178771937-7562d3a3-b4c5-41e6-8ab0-16704e957506.png">
 
