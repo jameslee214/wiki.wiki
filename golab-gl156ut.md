@@ -3,7 +3,7 @@
 - ₩399,000
 - `portable` `usb-c` `4K` `hdr`
 
-## 이미지
+## Images
 
 <img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/179013275-f4021bab-7223-43ff-bec9-8ecc0c0119cc.png">
 
