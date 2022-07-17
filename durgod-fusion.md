@@ -5,7 +5,7 @@
 - ₩199,000 `Wireless` `Bluetooth` `USB Dongle` `USB-C` `Red`
 - 훌륭한 디자인, 다재다능 (멀티 페어링(3), 블루투스, USB 동글, USB-C 충전), 비싼 가격, 상단 펑션 키 부재
 > 기본 배열에 익숙한 개발자에게 추천하지 않음
-## Images
+## Product Images
 
 <img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/179421957-02015581-ece9-400c-a576-59c3c15357b0.png">
 
