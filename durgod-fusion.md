@@ -1,10 +1,9 @@
 
 
 ## Durgod Fusion
-- [Danawa online store](https://prod.danawa.com/info/?pcode=13232666&keyword=durgod+fusion&cate=112782)
-- ₩199,000 `Wireless` `Bluetooth` `USB Dongle` `USB-C` `Red`
+- [Danawa online store](https://prod.danawa.com/info/?pcode=13232666&keyword=durgod+fusion&cate=112782) &nbsp;`in use`
+- ₩199,000 &nbsp;`Wireless` `Bluetooth` `USB Dongle` `USB-C` `Red`
 - 훌륭한 디자인, 다재다능 (멀티 페어링(3), 블루투스, USB 동글, USB-C 충전), 비싼 가격, 상단 펑션 키 부재
-- 현재 사용중
 > 기본 배열에 익숙한 개발자에게 추천하지 않음
 ## Product Image
 판매사에서 제공하는 이미지입니다.  
