@@ -22,7 +22,7 @@
 ## Keyboard & Mouse
 - Realforce 87u `gen1`
 - Durgod TAUCHE.T BW `beige`
-- Durgod Fusion `red`
+- [Durgod Fusion](durgod-fusion) `red`
 - Hansung GK893B `white`
 - Logitech MX Anyware`USB-C`
 - Logitech MX Vertical `USB-C`
