@@ -1,0 +1,1 @@
+[Danawa online store](https://prod.danawa.com/info/?pcode=13232666&keyword=durgod+fusion&cate=112782)
