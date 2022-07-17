@@ -7,6 +7,7 @@
 > 기본 배열에 익숙한 개발자에게 추천하지 않음
 ## Product Image
 판매사에서 제공하는 이미지입니다.  
+
 <img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/179421957-02015581-ece9-400c-a576-59c3c15357b0.png">
 
 <img width="380" alt="image" src="https://user-images.githubusercontent.com/52397976/179421988-8f1ce9e6-b37b-4e76-9e2b-00ed463fb842.png">
