@@ -3,7 +3,7 @@
     - [VINLIDEN](vinliden)
     - [HANSOLA](hansola)
     - [LAGKAPTEN](lagkapten)
-    - [LINNMON/ADILS](linnmon-adils)
+    - [LINNMON](linnmon)
     - [ALEX](alex)
     - [Single Monitor Arm](single-monitor-arm)
   - Cable
