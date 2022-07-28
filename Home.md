@@ -29,6 +29,9 @@
 - Logitech MX Lift Vertical `battrey`
 - Logitech MX Master 2 `USB-A`
 
+## Sounds
+- Marshall STOCKWELL II(marshall-stockwell)
+
 ## Laptop & Tablet
 - Lenovo Thinkpad X1 `gen7`
 - Apple Macbook Pro `15` `2016`
